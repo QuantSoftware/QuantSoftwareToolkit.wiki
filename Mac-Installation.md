@@ -106,7 +106,7 @@ The recommended process for installation of python dependencies and installation
 
         deactivate
 
-1. **Uninstalling QSTK**: Just remove the QSTK directory completely, please make sure you don't have an active virtual environment, if it is please deactivate first. 
+1. **Uninstalling QSTK**: Just remove the QSTK directory completely, please make sure you don't have an active virtual environment, if it is please deactivate first. Note that though it is possible to remove homebrew as well, we do not recommend it.
 
         rm -rf ~/QSTK
 
