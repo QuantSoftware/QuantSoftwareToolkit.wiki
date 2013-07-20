@@ -69,3 +69,4 @@ The recommended process for installation of python dependencies and installation
 1. **Uninstalling QSTK**. 
 
         sudo pip uninstall QSTK
+        rm -rf ~/QSTK
