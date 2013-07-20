@@ -48,8 +48,8 @@ The recommended process for installation of python dependencies and installation
 
    Create a directory named QSTK
    
-        mkdir QSTK
-        cd QSTK
+        mkdir ~/QSTK
+        cd ~/QSTK
 
    Download the examples zip file from the class website.
 
