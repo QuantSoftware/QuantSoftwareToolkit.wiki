@@ -1,5 +1,3 @@
-## Mac Installation
-
 This document is to mainly document the step by step installtion process for QSTK on MacOSx. The process has been completely tested on Mountain Lion and testing on other environments is still pending.
 
 ## Homebrew
