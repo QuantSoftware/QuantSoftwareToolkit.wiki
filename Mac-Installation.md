@@ -100,7 +100,7 @@ The recommended process for installation of python dependencies and installation
 
 1. **Usage instructions**: Now anytime you want to work using QSTK you need to activate the environment first using the command.
     
-        ~/QSTK/env/bin/activate
+        source ~/QSTK/env/bin/activate
 
    Once you finish working just deactivate the virtual environment.
 
