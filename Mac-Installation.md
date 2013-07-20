@@ -71,6 +71,7 @@ The recommended process for installation of python dependencies and installation
         pip install pandas
         pip install scikits.statsmodels
         pip install scikit-learn
+        pip install cvxopt
 
    Now lets install QSTK in this directory using pip as well.
 
