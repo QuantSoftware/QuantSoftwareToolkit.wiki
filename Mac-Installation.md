@@ -1,4 +1,4 @@
-This document is to mainly document the step by step installtion process for QSTK on MacOSx. The process has been completely tested on Mountain Lion and testing on other environments is still pending.
+This is documentation of the step by step installation process for QSTK on MacOSx. The process has been completely tested on Mountain Lion and testing on other environments is still pending.
 
 ## Homebrew
 
@@ -98,7 +98,7 @@ The recommended process for installation of python dependencies and installation
 
         deactivate
 
-1. **Usage instructions**: Now everytime you want to work using QSTK you need to activate the environment first using the command.
+1. **Usage instructions**: Now anytime you want to work using QSTK you need to activate the environment first using the command.
     
         ~/QSTK/env/bin/activate
 
@@ -113,4 +113,3 @@ The recommended process for installation of python dependencies and installation
 
 ## Macports
 This is work in progress. We're working on testing the installation using macports and would update the wiki soon.
-
