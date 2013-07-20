@@ -4,7 +4,7 @@ This document is to mainly document the step by step installtion process for QST
 
 The recommended process for installation of python dependencies and installation is using Homebrew. 
 
-1. Installing homebrew on MacOS:
+1. **Installing homebrew on MacOS**:
 
         ruby -e "$(curl -fsSL https://raw.github.com/mxcl/homebrew/go)"
     
@@ -16,7 +16,7 @@ The recommended process for installation of python dependencies and installation
    
         brew doctor
 
-1. Installing python and major dependencies:
+1. **Installing python and major dependencies**:
 
    Install Homebrew's python and then update pip and setuptools which are automatically installed with python. The default apple version of python has several dependency issues so it is better to use the homebrew version.
 
@@ -31,7 +31,7 @@ The recommended process for installation of python dependencies and installation
         pip install nose
         pip install virtualenv
 
-1. Install Numpy, Scipy and Matplotlib
+1. **Install Numpy, Scipy and Matplotlib**
 
    Numpy, Scipy and Matplotlib are big libraries which are used by almost all python projects. So it is better to install them globally then configure a virtualenv everytime. Also the compilation process of the three libraries is big so we use homebrew to install them instead of pip.
    
@@ -52,19 +52,19 @@ The recommended process for installation of python dependencies and installation
 
    Now you have all the major libraries installed using homebrew. 
 
-1. Create a directory for installation of QSTK
+1. **Create a directory** for installation of QSTK
 
         mkdir ~/QSTK
         cd ~/QSTK
 
-1. Creating a virtual environment inside QSTK directory.
+1. **Creating a virtual environment** inside QSTK directory.
 
    We will create a virtual environment inside the QSTK directory to avoid conflict with other projects and system configurations. In the second command we activate the virtual environment.
 
         virtualenv env --distribute --system-site-packages
         source ~/QSTK/env/bin/activate
 
-1. Installing the other dependencies and QSTK inside the virtual environment.
+1. **Installing the other dependencies and QSTK** inside the virtual environment.
 
    Now that we are in the active virtual environment. We will install the other dependencies using pip. So lets start by installing pandas, scikits.statsmodels and scikit-learn.
    
@@ -79,7 +79,7 @@ The recommended process for installation of python dependencies and installation
 
    Now we have installed QSTK successfully. 
 
-1. Downloads Examples and take QSTK for a spin. 
+1. **Downloads Examples** and take QSTK for a spin. 
 
         curl -O https://spark-public.s3.amazonaws.com/compinvesting1/QSTK-Setups/Examples.zip
         unzip Examples.zip
@@ -94,11 +94,11 @@ The recommended process for installation of python dependencies and installation
 
    You should see pdfs created in the ~/QSTK/Basic directory. Which can be opened using finder or using the `open` command.
   
-1. Deactivate your virtual environment using the deactivate command. 
+1. **Deactivate your virtual environment** using the deactivate command. 
 
         deactivate
 
-1. Usage instructions: Now everytime you want to work using QSTK you need to activate the environment first using the command.
+1. **Usage instructions**: Now everytime you want to work using QSTK you need to activate the environment first using the command.
     
         ~/QSTK/env/bin/activate
 
@@ -106,7 +106,7 @@ The recommended process for installation of python dependencies and installation
 
         deactivate
 
-1. Uninstalling QSTK. Just remove the QSTK directory completely, please make sure you don't have an active virtual environment, if it is please deactivate first. 
+1. **Uninstalling QSTK**: Just remove the QSTK directory completely, please make sure you don't have an active virtual environment, if it is please deactivate first. 
 
         rm -rf ~/QSTK
 
