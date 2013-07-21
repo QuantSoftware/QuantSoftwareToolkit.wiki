@@ -2,7 +2,7 @@ This is documentation of how to install QSTK from command line using the provide
 One command and boom you will have everything setup for you.
 
 ###Ubuntu Installation
-    wget -q -O - https://github.com/tucker777/QuantSoftwareToolkit/blob/master/Scripts/AutomatedUbuntu.sh | bash
+    wget -q -O - https://raw.github.com/tucker777/QuantSoftwareToolkit/master/Scripts/AutomatedUbuntu.sh | bash
 
 ###Mac Installation
-    curl -L https://github.com/tucker777/QuantSoftwareToolkit/blob/master/Scripts/AutomatedMac.sh | bash
+    curl -L https://raw.github.com/tucker777/QuantSoftwareToolkit/master/Scripts/AutomatedMac.sh | bash
