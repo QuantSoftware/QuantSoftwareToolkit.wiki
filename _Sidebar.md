@@ -1,2 +1,3 @@
-[[Mac-Installation]]
-[[Ubuntu-Installation]]
+- [[Mac-Installation]]
+- [[Ubuntu-Installation]]
+- [[Script-based-Installation]]
