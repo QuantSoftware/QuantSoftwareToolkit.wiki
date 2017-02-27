@@ -79,6 +79,13 @@ The recommended process for installation of python dependencies and installation
 
    Now we have installed QSTK successfully. 
 
+
+1. **Make python run as a framework*** for matplotlib
+
+   We will execute the following command
+
+        echo "backend: TkAgg" > ~/.matplotlib/matplotlibrc
+  
 1. **Downloads Examples** and take QSTK for a spin. 
 
         curl -O https://spark-public.s3.amazonaws.com/compinvesting1/QSTK-Setups/Examples.zip
