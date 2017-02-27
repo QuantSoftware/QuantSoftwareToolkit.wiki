@@ -79,8 +79,7 @@ The recommended process for installation of python dependencies and installation
 
    Now we have installed QSTK successfully. 
 
-
-1. **Make python run as a framework*** for matplotlib
+1. **Make python run as a framework** for matplotlib
 
    We will execute the following command
 
